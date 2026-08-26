@@ -23,7 +23,7 @@ export function CategoryDonutChart({ data }: { data: CategorySlice[] }) {
   }
 
   return (
-    <div className="flex flex-col items-center gap-4 sm:flex-row sm:items-center">
+    <div className="flex w-full flex-col items-center gap-4 sm:flex-row sm:items-center">
       <div className="relative h-56 w-56 shrink-0">
         <ResponsiveContainer width="100%" height="100%">
           <PieChart>

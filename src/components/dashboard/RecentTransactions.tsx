@@ -52,6 +52,7 @@ export function RecentTransactions({
           Belum ada transaksi
         </p>
       ) : (
+        <div className="overflow-x-auto">
         <table className="w-full text-sm">
           <tbody>
             {transactions.map((tx) => (
@@ -65,7 +66,7 @@ export function RecentTransactions({
                   </p>
                   <p className="text-xs text-zinc-400">{formatDate(tx.date)}</p>
                 </td>
-                <td className="px-3 py-3">
+                <td className="hidden px-3 py-3 md:table-cell">
                   {tx.category && (
                     <span
                       className="rounded-full px-2 py-0.5 text-xs font-medium"
@@ -101,6 +102,7 @@ export function RecentTransactions({
             ))}
           </tbody>
         </table>
+        </div>
       )}
     </div>
   );

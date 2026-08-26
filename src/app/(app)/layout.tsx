@@ -18,9 +18,9 @@ export default async function AppLayout({ children }: { children: ReactNode }) {
   return (
     <>
       <Sidebar user={session.user} />
-      <div className="ml-52 flex min-h-screen flex-col">
+      <div className="flex min-h-screen flex-col md:ml-52">
         <Header />
-        <main className="flex-1 px-6 py-6">{children}</main>
+        <main className="flex-1 px-4 py-6 pb-16 md:px-6 md:pb-6">{children}</main>
       </div>
     </>
   );

@@ -47,8 +47,8 @@ export function TransactionTable({
           <thead>
             <tr className="border-b border-zinc-100 text-left text-xs uppercase tracking-wide text-zinc-400">
               <th className="px-5 py-3 font-medium">Description</th>
-              <th className="px-3 py-3 font-medium">Category</th>
-              <th className="px-3 py-3 font-medium">Date</th>
+              <th className="hidden px-3 py-3 font-medium md:table-cell">Category</th>
+              <th className="hidden px-3 py-3 font-medium md:table-cell">Date</th>
               <th className="px-3 py-3 text-right font-medium">Amount</th>
               <th className="px-5 py-3 text-right font-medium">Actions</th>
             </tr>
@@ -69,7 +69,7 @@ export function TransactionTable({
                   <td className="px-5 py-3 font-medium text-zinc-900">
                     {tx.description || "Tanpa keterangan"}
                   </td>
-                  <td className="px-3 py-3">
+                  <td className="hidden px-3 py-3 md:table-cell">
                     {tx.category ? (
                       <span
                         className="rounded-full px-2 py-0.5 text-xs font-medium"
@@ -84,7 +84,7 @@ export function TransactionTable({
                       <span className="text-xs text-zinc-400">—</span>
                     )}
                   </td>
-                  <td className="px-3 py-3 whitespace-nowrap text-zinc-500">
+                  <td className="hidden whitespace-nowrap px-3 py-3 text-zinc-500 md:table-cell">
                     {formatDate(tx.date)}
                   </td>
                   <td
